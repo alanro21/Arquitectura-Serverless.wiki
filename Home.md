@@ -1,7 +1,7 @@
 # Arquitectura-Serverless
 
 <p align="center">
-  <img src="imagen/Fondo.png" width="500">
+  <img src="https://github.com/alanro21/Arquitectura-Serverless/blob/main/imagen/Fondo.png" width="500">
 </p>
 
 ## Introduccion
